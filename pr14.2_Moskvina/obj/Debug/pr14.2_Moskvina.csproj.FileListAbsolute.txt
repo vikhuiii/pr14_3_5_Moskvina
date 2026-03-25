@@ -1,0 +1,22 @@
+C:\Users\emosk\OneDrive\Рабочий стол\учеба\pr14.2_Moskvina\bin\Debug\pr14.2_Moskvina.exe.config
+C:\Users\emosk\OneDrive\Рабочий стол\учеба\pr14.2_Moskvina\bin\Debug\pr14.2_Moskvina.exe
+C:\Users\emosk\OneDrive\Рабочий стол\учеба\pr14.2_Moskvina\bin\Debug\pr14.2_Moskvina.pdb
+C:\Users\emosk\OneDrive\Рабочий стол\учеба\pr14.2_Moskvina\obj\Debug\pr14.2_Moskvina.csproj.AssemblyReference.cache
+C:\Users\emosk\OneDrive\Рабочий стол\учеба\pr14.2_Moskvina\obj\Debug\pr14._2_Moskvina.Form1.resources
+C:\Users\emosk\OneDrive\Рабочий стол\учеба\pr14.2_Moskvina\obj\Debug\pr14._2_Moskvina.Properties.Resources.resources
+C:\Users\emosk\OneDrive\Рабочий стол\учеба\pr14.2_Moskvina\obj\Debug\pr14.2_Moskvina.csproj.GenerateResource.cache
+C:\Users\emosk\OneDrive\Рабочий стол\учеба\pr14.2_Moskvina\obj\Debug\pr14.2_Moskvina.csproj.CoreCompileInputs.cache
+C:\Users\emosk\OneDrive\Рабочий стол\учеба\pr14.2_Moskvina\obj\Debug\pr14.2_Moskvina.exe
+C:\Users\emosk\OneDrive\Рабочий стол\учеба\pr14.2_Moskvina\obj\Debug\pr14.2_Moskvina.pdb
+C:\Users\emosk\OneDrive\Рабочий стол\учеба\pr14.2_Moskvina\obj\Debug\pr14.2_Moskvina.exe.config
+C:\Users\emosk\Downloads\pr14_1_2_Moskvina-main\pr14_1_2_Moskvina-main\pr14.2_Moskvina\bin\Debug\pr14.2_Moskvina.exe.config
+C:\Users\emosk\Downloads\pr14_1_2_Moskvina-main\pr14_1_2_Moskvina-main\pr14.2_Moskvina\bin\Debug\pr14.2_Moskvina.exe
+C:\Users\emosk\Downloads\pr14_1_2_Moskvina-main\pr14_1_2_Moskvina-main\pr14.2_Moskvina\bin\Debug\pr14.2_Moskvina.pdb
+C:\Users\emosk\Downloads\pr14_1_2_Moskvina-main\pr14_1_2_Moskvina-main\pr14.2_Moskvina\obj\Debug\pr14.2_Moskvina.csproj.AssemblyReference.cache
+C:\Users\emosk\Downloads\pr14_1_2_Moskvina-main\pr14_1_2_Moskvina-main\pr14.2_Moskvina\obj\Debug\pr14.2_Moskvina.exe.config
+C:\Users\emosk\Downloads\pr14_1_2_Moskvina-main\pr14_1_2_Moskvina-main\pr14.2_Moskvina\obj\Debug\pr14._2_Moskvina.Form1.resources
+C:\Users\emosk\Downloads\pr14_1_2_Moskvina-main\pr14_1_2_Moskvina-main\pr14.2_Moskvina\obj\Debug\pr14._2_Moskvina.Properties.Resources.resources
+C:\Users\emosk\Downloads\pr14_1_2_Moskvina-main\pr14_1_2_Moskvina-main\pr14.2_Moskvina\obj\Debug\pr14.2_Moskvina.csproj.GenerateResource.cache
+C:\Users\emosk\Downloads\pr14_1_2_Moskvina-main\pr14_1_2_Moskvina-main\pr14.2_Moskvina\obj\Debug\pr14.2_Moskvina.csproj.CoreCompileInputs.cache
+C:\Users\emosk\Downloads\pr14_1_2_Moskvina-main\pr14_1_2_Moskvina-main\pr14.2_Moskvina\obj\Debug\pr14.2_Moskvina.exe
+C:\Users\emosk\Downloads\pr14_1_2_Moskvina-main\pr14_1_2_Moskvina-main\pr14.2_Moskvina\obj\Debug\pr14.2_Moskvina.pdb
